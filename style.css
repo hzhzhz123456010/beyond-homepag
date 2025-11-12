@@ -1,0 +1,360 @@
+/* --- 기본 스타일 (기존과 동일) --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Malgun Gothic', '맑은 고딕', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+/* --- 헤더 및 내비게이션 (기존과 동일) --- */
+header {
+    background: #fff;
+    color: #333;
+    padding: 1rem 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo a {
+    color: #0056b3;
+    font-size: 1.8rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    padding: 0 1rem;
+}
+
+.nav-links a {
+    color: #333;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #0056b3;
+}
+
+.burger {
+    display: none;
+    cursor: pointer;
+}
+
+.burger div {
+    width: 25px;
+    height: 3px;
+    background-color: #333;
+    margin: 5px;
+    transition: all 0.3s ease;
+}
+
+/* --- 2단 레이아웃 (새로 추가) --- */
+.main-container {
+    display: flex;
+    width: 90%;
+    max-width: 1200px;
+    margin: 2rem auto;
+    gap: 2rem;
+}
+
+/* --- 사이드바 (새로 추가) --- */
+#sidebar {
+    flex-basis: 250px; /* 사이드바 고정 너비 */
+    flex-shrink: 0;
+}
+
+#sidebar h2 {
+    font-size: 1.8rem;
+    color: #fff;
+    background-color: #5d9a40; /* 이미지의 녹색 */
+    padding: 1rem;
+    text-align: center;
+}
+
+.side-menu {
+    list-style: none;
+    background: #fff;
+    border: 1px solid #ddd;
+}
+
+.side-menu li a {
+    display: block;
+    padding: 0.8rem 1.2rem;
+    text-decoration: none;
+    color: #555;
+    border-bottom: 1px solid #eee;
+}
+
+.side-menu li a:hover,
+.side-menu li.active a {
+    background-color: #f4f4f4;
+    color: #5d9a40;
+    font-weight: bold;
+}
+
+.customer-center {
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 1rem;
+    margin-top: 1.5rem;
+    text-align: center;
+}
+
+.customer-center h3 {
+    font-size: 1rem;
+    color: #5d9a40;
+    margin-bottom: 0.5rem;
+}
+
+.customer-center .phone-number {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 0.2rem;
+}
+
+.customer-center .info {
+    font-size: 0.9rem;
+    color: #777;
+    margin-bottom: 1rem;
+}
+
+.online-consult {
+    display: inline-block;
+    background: #888;
+    color: #fff;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    font-size: 0.9rem;
+    border-radius: 3px;
+}
+.online-consult:hover {
+    background: #777;
+}
+
+/* --- 메인 콘텐츠 (새로 추가) --- */
+#main-content {
+    flex-grow: 1; /* 남은 공간 모두 사용 */
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 2rem;
+}
+
+.breadcrumbs {
+    font-size: 0.9rem;
+    color: #777;
+    margin-bottom: 1rem;
+    text-align: right;
+}
+
+.page-title {
+    font-size: 2.2rem;
+    color: #333;
+    margin-bottom: 1.5rem;
+    border-bottom: 3px solid #5d9a40;
+    padding-bottom: 0.5rem;
+}
+
+#main-content h3 {
+    font-size: 1.4rem;
+    color: #333;
+    margin-top: 2.5rem;
+    margin-bottom: 1rem;
+    padding-left: 14px;
+    border-left: 4px solid #5d9a40;
+}
+
+/* 회사개요 표 스타일 */
+.company-table {
+    width: 100%;
+    border-collapse: collapse;
+    border-top: 2px solid #777;
+}
+
+.company-table th,
+.company-table td {
+    border: 1px solid #ddd;
+    padding: 0.75rem;
+    font-size: 0.95rem;
+}
+
+.company-table th {
+    background-color: #f9f9f9;
+    width: 120px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* 경영방침 스타일 */
+.mission-quote {
+    text-align: center;
+    font-size: 1.3rem;
+    color: #555;
+    margin: 1.5rem 0;
+}
+.mission-quote strong {
+    font-size: 1.5rem;
+    color: #5d9a40;
+}
+
+.policy-container {
+    display: flex;
+    justify-content: space-around;
+    gap: 1rem;
+    margin: 2rem 0;
+    flex-wrap: wrap;
+}
+
+.policy-box {
+    flex-basis: 30%;
+    min-width: 180px;
+    background-color: #5d9a40;
+    color: #fff;
+    padding: 2.5rem 1.5rem;
+    text-align: center;
+    font-size: 1.3rem;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+/* 회사연혁 스타일 */
+.history-timeline .year-block {
+    margin-bottom: 1.5rem;
+    border-left: 3px solid #ddd;
+    padding-left: 1.5rem;
+    position: relative;
+}
+
+.history-timeline .year-block:before {
+    content: '';
+    position: absolute;
+    left: -8px;
+    top: 0;
+    width: 13px;
+    height: 13px;
+    background: #5d9a40;
+    border-radius: 50%;
+}
+
+
+.history-timeline h4 {
+    font-size: 1.8rem;
+    color: #5d9a40;
+    margin-bottom: 0.5rem;
+}
+
+.history-timeline ul {
+    list-style: none;
+}
+
+.history-timeline li {
+    display: flex;
+    margin-bottom: 0.7rem;
+    font-size: 0.95rem;
+}
+
+.history-timeline li span {
+    font-weight: bold;
+    margin-right: 1.5rem;
+    color: #333;
+    width: 30px;
+}
+
+/* --- 푸터 (스타일 수정) --- */
+footer {
+    background: #f4f4f4;
+    color: #777;
+    text-align: center;
+    padding: 2rem 5%;
+    margin-top: 2rem;
+    font-size: 0.9rem;
+    border-top: 1px solid #ddd;
+    line-height: 1.8;
+}
+
+/* --- 반응형 디자인 --- */
+@media screen and (max-width: 768px) {
+    /* 햄버거 메뉴 관련 (기존과 동일) */
+    .nav-links {
+        position: absolute;
+        right: 0px;
+        height: 92vh;
+        top: 8vh;
+        background-color: #fff;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-around;
+        width: 50%;
+        transform: translateX(100%);
+        transition: transform 0.5s ease-in;
+    }
+
+    .nav-links.nav-active {
+        transform: translateX(0%);
+    }
+
+    .burger {
+        display: block;
+    }
+
+    .toggle .line1 { transform: rotate(-45deg) translate(-5px, 6px); }
+    .toggle .line2 { opacity: 0; }
+    .toggle .line3 { transform: rotate(45deg) translate(-5px, -6px); }
+
+    /* --- 페이지 레이아웃 (반응형 수정) --- */
+    .main-container {
+        flex-direction: column; /* 사이드바와 메인 콘텐츠를 세로로 쌓음 */
+        width: 100%;
+        margin-top: 1rem;
+    }
+    
+    #sidebar {
+        width: 95%;
+        margin: 0 auto;
+    }
+
+    #main-content {
+        width: 95%;
+        margin: 0 auto;
+        padding: 1.5rem;
+    }
+
+    .policy-box {
+        flex-basis: 100%;
+        margin-bottom: 1rem;
+    }
+
+    .company-table th,
+    .company-table td {
+        font-size: 0.9rem;
+        padding: 0.5rem;
+    }
+}
+
+@keyframes navLinkFade {
+    from { opacity: 0; transform: translateX(50px); }
+    to { opacity: 1; transform: translateX(0px); }
+}
